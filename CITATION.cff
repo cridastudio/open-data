@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "crida studio open data"
+type: dataset
+authors:
+  - family-names: "Monje Navidad"
+    given-names: "David"
+    orcid: "https://orcid.org/0009-0007-2275-4881"
+    affiliation: "crida studio"
+license: CC-BY-4.0
+url: "https://www.crida.studio/"
+repository-code: "https://github.com/cridastudio/open-data"
+keywords:
+  - bioprocessing
+  - biotechnology
+  - pharmaceuticals
+  - open data
+  - Spain
+  - Europe

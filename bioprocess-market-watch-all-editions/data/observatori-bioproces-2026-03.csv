@@ -1,0 +1,406 @@
+indicator,territory,period,value,unit,source,downloaded
+ema_autoritzacions,European Union (EMA centralised procedure),2025-03,6,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-04,5,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-05,3,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-06,18,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-07,11,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-08,13,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-09,11,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-10,1,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-11,14,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2025-12,1,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2026-01,11,medicines,EMA medicines table,2026-11-01
+ema_autoritzacions,European Union (EMA centralised procedure),2026-02,7,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-03,1,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-04,0,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-05,2,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-06,10,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-07,3,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-08,6,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-09,4,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-10,0,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-11,9,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2025-12,0,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2026-01,2,medicines,EMA medicines table,2026-11-01
+ema_biosimilars,European Union (EMA centralised procedure),2026-02,2,medicines,EMA medicines table,2026-11-01
+fda_cder,United States,2025-03,2,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-04,3,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-05,3,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-06,3,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-07,6,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-08,5,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-09,5,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-10,2,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-11,5,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2025-12,7,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2026-01,1,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cder,United States,2026-02,4,approvals,FDA CDER Novel Drug Approvals,2026-11-01
+fda_cber,United States,2025-03,1,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-04,1,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-05,2,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-06,0,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-07,0,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-08,1,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-09,1,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-10,0,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-11,9,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2025-12,3,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2026-01,0,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_cber,United States,2026-02,0,licenses,FDA CBER Biological License Application Approvals,2026-11-01
+fda_total,United States,2025-03,3,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-04,4,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-05,5,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-06,3,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-07,6,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-08,6,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-09,6,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-10,2,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-11,14,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2025-12,10,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2026-01,1,approvals,FDA CDER and CBER,2026-11-01
+fda_total,United States,2026-02,4,approvals,FDA CDER and CBER,2026-11-01
+assajos_mon,World,2025-03,63,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-04,44,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-05,61,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-06,65,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-07,57,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-08,46,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-09,47,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-10,47,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-11,42,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2025-12,62,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2026-01,57,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mon,World,2026-02,55,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-03,12,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-04,13,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-05,14,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-06,15,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-07,14,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-08,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-09,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-10,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-11,8,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2025-12,17,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2026-01,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_europa,"Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",2026-02,13,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-03,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-04,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-05,8,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-06,8,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-07,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-08,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-09,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-10,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-11,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2025-12,8,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2026-01,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_de,Germany,2026-02,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-03,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-04,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-05,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-06,10,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-07,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-08,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-09,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-10,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-11,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2025-12,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2026-01,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_fr,France,2026-02,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-03,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-04,8,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-05,11,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-06,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-07,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-08,8,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-09,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-10,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-11,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2025-12,13,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2026-01,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_es,Spain,2026-02,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-03,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-04,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-05,10,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-06,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-07,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-08,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-09,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-10,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-11,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2025-12,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2026-01,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_it,Italy,2026-02,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-03,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-04,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-05,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-06,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-07,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-08,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-09,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-10,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-11,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2025-12,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2026-01,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_uk,United Kingdom,2026-02,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-03,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-04,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-05,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-06,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-07,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-08,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-09,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-10,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-11,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2025-12,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2026-01,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_nl,Netherlands,2026-02,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-03,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-04,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-05,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-06,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-07,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-08,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-09,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-10,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-11,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2025-12,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2026-01,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_be,Belgium,2026-02,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-03,8,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-04,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-05,10,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-06,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-07,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-08,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-09,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-10,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-11,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2025-12,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2026-01,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_pl,Poland,2026-02,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-03,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-04,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-05,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-06,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-07,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-08,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-09,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-10,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-11,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2025-12,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2026-01,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ch,Switzerland,2026-02,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-03,28,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-04,24,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-05,27,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-06,23,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-07,27,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-08,19,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-09,13,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-10,18,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-11,13,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2025-12,31,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2026-01,18,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_us,United States,2026-02,13,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-03,29,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-04,16,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-05,30,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-06,23,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-07,24,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-08,20,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-09,28,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-10,20,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-11,18,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2025-12,32,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2026-01,27,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_asia,"Asia (Japan, China, India, South Korea)",2026-02,26,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-03,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-04,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-05,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-06,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-07,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-08,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-09,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-10,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-11,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2025-12,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2026-01,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_jp,Japan,2026-02,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-03,23,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-04,13,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-05,25,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-06,20,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-07,17,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-08,15,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-09,25,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-10,16,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-11,16,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2025-12,24,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2026-01,21,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cn,China,2026-02,21,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-03,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-04,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-05,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-06,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-07,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-08,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-09,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-10,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-11,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2025-12,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2026-01,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_in,India,2026-02,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-03,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-04,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-05,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-06,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-07,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-08,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-09,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-10,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-11,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2025-12,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2026-01,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_kr,South Korea,2026-02,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-03,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-04,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-05,8,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-06,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-07,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-08,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-09,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-10,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-11,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2025-12,9,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2026-01,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_llatam,"Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",2026-02,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-03,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-04,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-05,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-06,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-07,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-08,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-09,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-10,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-11,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2025-12,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2026-01,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_br,Brazil,2026-02,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-03,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-04,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-05,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-06,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-07,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-08,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-09,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-10,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-11,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2025-12,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2026-01,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_mx,Mexico,2026-02,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-03,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-04,6,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-05,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-06,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-07,5,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-08,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-09,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-10,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-11,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2025-12,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2026-01,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_ar,Argentina,2026-02,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-03,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-04,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-05,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-06,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-07,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-08,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-09,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-10,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-11,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2025-12,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2026-01,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_co,Colombia,2026-02,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-03,7,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-04,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-05,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-06,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-07,3,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-08,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-09,0,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-10,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-11,2,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2025-12,4,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2026-01,1,studies,ClinicalTrials.gov API v2,2026-11-01
+assajos_cl,Chile,2026-02,1,studies,ClinicalTrials.gov API v2,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-03,179839447,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-04,155274431,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-05,158837214,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-06,167479968,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-07,183828748,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-08,152702945,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-09,171200966,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-10,194322780,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-11,207414092,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2025-12,207864244,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2026-01,159894339,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_ue27,EU27 (sum of the 27 member states),2026-02,158349452,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Germany,2026-02,38846332,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Netherlands,2026-02,16114269,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Sweden,2026-02,14997913,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,France,2026-02,13540218,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Italy,2026-02,8527624,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Spain,2026-02,8269450,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Austria,2026-02,7586310,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Finland,2026-02,5658998,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Belgium,2026-02,5498779,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Poland,2026-02,5440743,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Czechia,2026-02,5107629,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Hungary,2026-02,5010962,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Denmark,2026-02,4231835,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Ireland,2026-02,3821785,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Slovenia,2026-02,3385123,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Slovakia,2026-02,2823704,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Portugal,2026-02,2179225,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Romania,2026-02,2108443,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Bulgaria,2026-02,1172397,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Greece,2026-02,1065884,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Croatia,2026-02,982922,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Estonia,2026-02,650842,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Lithuania,2026-02,559690,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Latvia,2026-02,257674,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Cyprus,2026-02,233297,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Luxembourg,2026-02,222692,EUR,Eurostat Comext DS-045409,2026-11-01
+comext_estat_membre,Malta,2026-02,54712,EUR,Eurostat Comext DS-045409,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-03,10,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-04,8,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-05,7,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-06,7,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-07,8,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-08,6,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-09,11,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-10,11,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-11,8,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2025-12,13,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2026-01,5,letters,FDA Warning Letters,2026-11-01
+fda_cartes_cgmp,World (letters issued by FDA CDER and CBER),2026-02,6,letters,FDA Warning Letters,2026-11-01
+anvisa_biologics,Brazil,2025-03,10,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-04,4,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-05,1,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-06,4,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-07,0,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-08,1,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-09,8,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-10,8,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-11,0,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2025-12,4,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2026-01,1,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+anvisa_biologics,Brazil,2026-02,0,registrations,ANVISA DADOS_ABERTOS_MEDICAMENTOS,2026-11-01
+pmda_any_fiscal,Japan,2020-04/2021-03,123,entries,PMDA List of Approved Drugs,2026-11-01
+pmda_any_fiscal,Japan,2021-04/2022-03,146,entries,PMDA List of Approved Drugs,2026-11-01
+pmda_any_fiscal,Japan,2022-04/2023-03,136,entries,PMDA List of Approved Drugs,2026-11-01
+pmda_any_fiscal,Japan,2023-04/2024-03,123,entries,PMDA List of Approved Drugs,2026-11-01
+pmda_any_fiscal,Japan,2024-04/2025-03,135,entries,PMDA List of Approved Drugs,2026-11-01
+pmda_any_fiscal_parcial,Japan,2025-04/2026-02,119,entries,PMDA List of Approved Drugs,2026-11-01

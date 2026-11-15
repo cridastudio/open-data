@@ -1,0 +1,3715 @@
+{
+ "name": "observatori-bioproces-2026-10",
+ "title": {
+  "ca": "Observatori de mercat bioprocés, dades de l'edició d'octubre de 2026",
+  "es": "Observatorio de mercado bioproceso, datos de la edición de octubre de 2026",
+  "en": "Bioprocess Market Watch, data for the October 2026 edition"
+ },
+ "period": "2026-10",
+ "temporal": "2025-10-01/2026-09-30",
+ "generated": "2026-11-01",
+ "description": "Aggregated figures from official open sources, with no company or product rows. Counts of records (medicines, approvals, licenses, warning letters, trials, registrations) and, for Eurostat Comext, import values in euros. Counts are not market size or demand.",
+ "creator": {
+  "name": "crida studio",
+  "url": "https://www.crida.studio/"
+ },
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "columns": [
+  "indicator",
+  "territory",
+  "period",
+  "value",
+  "unit",
+  "source",
+  "downloaded"
+ ],
+ "sources": [
+  {
+   "name": "EMA, medicines table",
+   "url": "https://www.ema.europa.eu/en/medicines/download-medicine-data",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "name": "FDA, CDER novel drug approvals",
+   "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "name": "FDA, CBER biologics license approvals",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "name": "FDA, warning letters",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "name": "ClinicalTrials.gov, API v2",
+   "url": "https://clinicaltrials.gov/api/v2/studies",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "name": "Eurostat, Comext DS-045409",
+   "url": "https://ec.europa.eu/eurostat/web/international-trade-in-goods/database",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "name": "ANVISA, open medicines data",
+   "url": "https://dados.anvisa.gov.br/dados/",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "name": "PMDA, list of approved drugs",
+   "url": "https://www.pmda.go.jp/english/review-services/reviews/approved-information/drugs/0002.html",
+   "downloaded": "2026-11-01"
+  }
+ ],
+ "data": [
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2025-11",
+   "value": 14,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2025-12",
+   "value": 1,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-01",
+   "value": 11,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-02",
+   "value": 7,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-03",
+   "value": 6,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-04",
+   "value": 12,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-05",
+   "value": 6,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-06",
+   "value": 5,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-07",
+   "value": 8,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-08",
+   "value": 4,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_autoritzacions",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-09",
+   "value": 7,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2025-10",
+   "value": 0,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2025-11",
+   "value": 9,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2025-12",
+   "value": 0,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-01",
+   "value": 2,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-02",
+   "value": 2,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-03",
+   "value": 0,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-04",
+   "value": 5,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-05",
+   "value": 1,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-06",
+   "value": 1,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-07",
+   "value": 1,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-08",
+   "value": 1,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "ema_biosimilars",
+   "territory": "European Union (EMA centralised procedure)",
+   "period": "2026-09",
+   "value": 1,
+   "unit": "medicines",
+   "source": "EMA medicines table",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2025-10",
+   "value": 2,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2025-11",
+   "value": 5,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2025-12",
+   "value": 7,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-01",
+   "value": 1,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-02",
+   "value": 4,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-03",
+   "value": 5,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-04",
+   "value": 2,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-05",
+   "value": 8,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-06",
+   "value": 3,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-07",
+   "value": 6,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-08",
+   "value": 7,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cder",
+   "territory": "United States",
+   "period": "2026-09",
+   "value": 9,
+   "unit": "approvals",
+   "source": "FDA CDER Novel Drug Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2025-10",
+   "value": 0,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2025-11",
+   "value": 9,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2025-12",
+   "value": 3,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-01",
+   "value": 0,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-02",
+   "value": 0,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-03",
+   "value": 2,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-04",
+   "value": 1,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-05",
+   "value": 0,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-06",
+   "value": 1,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-07",
+   "value": 2,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-08",
+   "value": 3,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cber",
+   "territory": "United States",
+   "period": "2026-09",
+   "value": 1,
+   "unit": "licenses",
+   "source": "FDA CBER Biological License Application Approvals",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2025-10",
+   "value": 2,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2025-11",
+   "value": 14,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2025-12",
+   "value": 10,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-01",
+   "value": 1,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-02",
+   "value": 4,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-03",
+   "value": 7,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-04",
+   "value": 3,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-05",
+   "value": 8,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-06",
+   "value": 4,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-07",
+   "value": 8,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-08",
+   "value": 10,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_total",
+   "territory": "United States",
+   "period": "2026-09",
+   "value": 10,
+   "unit": "approvals",
+   "source": "FDA CDER and CBER",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2025-10",
+   "value": 47,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2025-11",
+   "value": 42,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2025-12",
+   "value": 62,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-01",
+   "value": 57,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-02",
+   "value": 55,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-03",
+   "value": 74,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-04",
+   "value": 54,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-05",
+   "value": 49,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-06",
+   "value": 59,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-07",
+   "value": 39,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-08",
+   "value": 46,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mon",
+   "territory": "World",
+   "period": "2026-09",
+   "value": 62,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2025-10",
+   "value": 7,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2025-11",
+   "value": 8,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2025-12",
+   "value": 17,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-01",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-02",
+   "value": 13,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-03",
+   "value": 8,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-04",
+   "value": 11,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-05",
+   "value": 10,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-06",
+   "value": 10,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-07",
+   "value": 7,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-08",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_europa",
+   "territory": "Europe (EU27, United Kingdom, Switzerland, Norway, Iceland)",
+   "period": "2026-09",
+   "value": 10,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2025-10",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2025-11",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2025-12",
+   "value": 8,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-01",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-02",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-03",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-04",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-05",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-06",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-07",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-08",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_de",
+   "territory": "Germany",
+   "period": "2026-09",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2025-10",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2025-11",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2025-12",
+   "value": 7,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-01",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-02",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-03",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-04",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-05",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-06",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-07",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_fr",
+   "territory": "France",
+   "period": "2026-09",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2025-10",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2025-11",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2025-12",
+   "value": 13,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-01",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-02",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-03",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-04",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-05",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-06",
+   "value": 7,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-07",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-08",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_es",
+   "territory": "Spain",
+   "period": "2026-09",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2025-10",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2025-11",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2025-12",
+   "value": 9,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-01",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-02",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-03",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-04",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-05",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-06",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-08",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_it",
+   "territory": "Italy",
+   "period": "2026-09",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2025-10",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2025-11",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2025-12",
+   "value": 7,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-01",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-02",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-03",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-04",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-05",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-06",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-07",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-08",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_uk",
+   "territory": "United Kingdom",
+   "period": "2026-09",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2025-11",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2025-12",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-01",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-02",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-03",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-04",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-05",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-06",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-07",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_nl",
+   "territory": "Netherlands",
+   "period": "2026-09",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2025-10",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2025-11",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2025-12",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-01",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-02",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-03",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-04",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-05",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-06",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-07",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_be",
+   "territory": "Belgium",
+   "period": "2026-09",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2025-10",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2025-11",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2025-12",
+   "value": 7,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-01",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-02",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-03",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-04",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-05",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-06",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_pl",
+   "territory": "Poland",
+   "period": "2026-09",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2025-10",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2025-11",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2025-12",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-01",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-02",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-03",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-04",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-05",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-06",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-08",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ch",
+   "territory": "Switzerland",
+   "period": "2026-09",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2025-10",
+   "value": 18,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2025-11",
+   "value": 13,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2025-12",
+   "value": 31,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-01",
+   "value": 18,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-02",
+   "value": 13,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-03",
+   "value": 11,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-04",
+   "value": 17,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-05",
+   "value": 14,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-06",
+   "value": 23,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-07",
+   "value": 14,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-08",
+   "value": 18,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_us",
+   "territory": "United States",
+   "period": "2026-09",
+   "value": 24,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2025-10",
+   "value": 20,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2025-11",
+   "value": 18,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2025-12",
+   "value": 32,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-01",
+   "value": 27,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-02",
+   "value": 26,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-03",
+   "value": 45,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-04",
+   "value": 17,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-05",
+   "value": 26,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-06",
+   "value": 25,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-07",
+   "value": 12,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-08",
+   "value": 12,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_asia",
+   "territory": "Asia (Japan, China, India, South Korea)",
+   "period": "2026-09",
+   "value": 16,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2025-10",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2025-11",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2025-12",
+   "value": 9,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-01",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-02",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-03",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-04",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-05",
+   "value": 7,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-06",
+   "value": 9,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-07",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-08",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_jp",
+   "territory": "Japan",
+   "period": "2026-09",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2025-10",
+   "value": 16,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2025-11",
+   "value": 16,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2025-12",
+   "value": 24,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-01",
+   "value": 21,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-02",
+   "value": 21,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-03",
+   "value": 45,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-04",
+   "value": 12,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-05",
+   "value": 21,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-06",
+   "value": 18,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-07",
+   "value": 8,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-08",
+   "value": 9,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cn",
+   "territory": "China",
+   "period": "2026-09",
+   "value": 9,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2025-10",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2025-11",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2025-12",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-01",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-02",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-03",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-04",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-05",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-06",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_in",
+   "territory": "India",
+   "period": "2026-09",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2025-11",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2025-12",
+   "value": 7,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-01",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-02",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-03",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-04",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-05",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-06",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-07",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-08",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_kr",
+   "territory": "South Korea",
+   "period": "2026-09",
+   "value": 5,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2025-11",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2025-12",
+   "value": 9,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-01",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-02",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-03",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-04",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-05",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-06",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-08",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_llatam",
+   "territory": "Latin America (Brazil, Mexico, Argentina, Colombia, Chile)",
+   "period": "2026-09",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2025-11",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2025-12",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-01",
+   "value": 6,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-02",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-03",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-04",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-05",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-06",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_br",
+   "territory": "Brazil",
+   "period": "2026-09",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2025-11",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2025-12",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-01",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-02",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-03",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-04",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-05",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-06",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_mx",
+   "territory": "Mexico",
+   "period": "2026-09",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2025-11",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2025-12",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-01",
+   "value": 3,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-02",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-03",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-04",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-05",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-06",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-08",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_ar",
+   "territory": "Argentina",
+   "period": "2026-09",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2025-11",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2025-12",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-01",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-02",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-03",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-04",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-05",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-06",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_co",
+   "territory": "Colombia",
+   "period": "2026-09",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2025-10",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2025-11",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2025-12",
+   "value": 4,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-01",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-02",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-03",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-04",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-05",
+   "value": 2,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-06",
+   "value": 1,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-07",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-08",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "assajos_cl",
+   "territory": "Chile",
+   "period": "2026-09",
+   "value": 0,
+   "unit": "studies",
+   "source": "ClinicalTrials.gov API v2",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2025-08",
+   "value": 152702945,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2025-09",
+   "value": 171200966,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2025-10",
+   "value": 194322780,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2025-11",
+   "value": 207414092,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2025-12",
+   "value": 207864244,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2026-01",
+   "value": 159894339,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2026-02",
+   "value": 158349452,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2026-03",
+   "value": 182467619,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2026-04",
+   "value": 204611767,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2026-05",
+   "value": 184970262,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2026-06",
+   "value": 213481566,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_ue27",
+   "territory": "EU27 (sum of the 27 member states)",
+   "period": "2026-07",
+   "value": 192246913,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Germany",
+   "period": "2026-07",
+   "value": 54060336,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Netherlands",
+   "period": "2026-07",
+   "value": 23287780,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Spain",
+   "period": "2026-07",
+   "value": 14960558,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "France",
+   "period": "2026-07",
+   "value": 14658518,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Italy",
+   "period": "2026-07",
+   "value": 12125845,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Hungary",
+   "period": "2026-07",
+   "value": 8923911,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Poland",
+   "period": "2026-07",
+   "value": 8563528,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Austria",
+   "period": "2026-07",
+   "value": 8248052,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Belgium",
+   "period": "2026-07",
+   "value": 6806286,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Sweden",
+   "period": "2026-07",
+   "value": 5536296,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Romania",
+   "period": "2026-07",
+   "value": 5499678,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Ireland",
+   "period": "2026-07",
+   "value": 4901822,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Czechia",
+   "period": "2026-07",
+   "value": 4892879,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Denmark",
+   "period": "2026-07",
+   "value": 3608789,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Finland",
+   "period": "2026-07",
+   "value": 3085603,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Slovakia",
+   "period": "2026-07",
+   "value": 2779651,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Slovenia",
+   "period": "2026-07",
+   "value": 2675287,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Portugal",
+   "period": "2026-07",
+   "value": 1915738,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Greece",
+   "period": "2026-07",
+   "value": 1532715,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Estonia",
+   "period": "2026-07",
+   "value": 1465570,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Croatia",
+   "period": "2026-07",
+   "value": 832777,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Lithuania",
+   "period": "2026-07",
+   "value": 614218,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Bulgaria",
+   "period": "2026-07",
+   "value": 519924,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Luxembourg",
+   "period": "2026-07",
+   "value": 255581,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Latvia",
+   "period": "2026-07",
+   "value": 204551,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Cyprus",
+   "period": "2026-07",
+   "value": 146289,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "comext_estat_membre",
+   "territory": "Malta",
+   "period": "2026-07",
+   "value": 144731,
+   "unit": "EUR",
+   "source": "Eurostat Comext DS-045409",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2025-10",
+   "value": 11,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2025-11",
+   "value": 8,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2025-12",
+   "value": 13,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-01",
+   "value": 5,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-02",
+   "value": 6,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-03",
+   "value": 9,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-04",
+   "value": 12,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-05",
+   "value": 10,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-06",
+   "value": 15,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-07",
+   "value": 11,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-08",
+   "value": 11,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "fda_cartes_cgmp",
+   "territory": "World (letters issued by FDA CDER and CBER)",
+   "period": "2026-09",
+   "value": 13,
+   "unit": "letters",
+   "source": "FDA Warning Letters",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2025-10",
+   "value": 8,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2025-11",
+   "value": 0,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2025-12",
+   "value": 4,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-01",
+   "value": 1,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-02",
+   "value": 0,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-03",
+   "value": 6,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-04",
+   "value": 20,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-05",
+   "value": 12,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-06",
+   "value": 14,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-07",
+   "value": 10,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-08",
+   "value": 6,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "anvisa_biologics",
+   "territory": "Brazil",
+   "period": "2026-09",
+   "value": 6,
+   "unit": "registrations",
+   "source": "ANVISA DADOS_ABERTOS_MEDICAMENTOS",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "pmda_any_fiscal",
+   "territory": "Japan",
+   "period": "2020-04/2021-03",
+   "value": 123,
+   "unit": "entries",
+   "source": "PMDA List of Approved Drugs",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "pmda_any_fiscal",
+   "territory": "Japan",
+   "period": "2021-04/2022-03",
+   "value": 146,
+   "unit": "entries",
+   "source": "PMDA List of Approved Drugs",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "pmda_any_fiscal",
+   "territory": "Japan",
+   "period": "2022-04/2023-03",
+   "value": 136,
+   "unit": "entries",
+   "source": "PMDA List of Approved Drugs",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "pmda_any_fiscal",
+   "territory": "Japan",
+   "period": "2023-04/2024-03",
+   "value": 123,
+   "unit": "entries",
+   "source": "PMDA List of Approved Drugs",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "pmda_any_fiscal",
+   "territory": "Japan",
+   "period": "2024-04/2025-03",
+   "value": 135,
+   "unit": "entries",
+   "source": "PMDA List of Approved Drugs",
+   "downloaded": "2026-11-01"
+  },
+  {
+   "indicator": "pmda_any_fiscal_parcial",
+   "territory": "Japan",
+   "period": "2025-04/2026-02",
+   "value": 119,
+   "unit": "entries",
+   "source": "PMDA List of Approved Drugs",
+   "downloaded": "2026-11-01"
+  }
+ ]
+}

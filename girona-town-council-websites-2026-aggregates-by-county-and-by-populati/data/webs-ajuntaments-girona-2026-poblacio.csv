@@ -1,0 +1,6 @@
+tram_poblacio,poblacio_min,poblacio_max,municipis,webs_analitzades,webs_no_analitzades,https_forcat_si,https_forcat_no,https_forcat_base,viewport,meta_description,un_sol_h1,cap_h1,mes_d_un_h1,lang_declarat,lang_ca,hreflang,dades_estructurades_jsonld,enllac_accessibilitat,mencio_cookies,last_modified,wordpress,tema_wp_diputacio,compleixen_6_basics,index_basics_mitja
+fins a 500 hab.,0,500,84,79,5,79,0,79,79,9,76,3,0,79,78,0,79,75,79,0,77,75,7,5.03
+501-2.000 hab.,501,2000,74,70,4,67,3,70,70,20,60,8,2,70,68,2,64,55,67,2,60,54,11,4.89
+2.001-5.000 hab.,2001,5000,28,26,2,24,2,26,26,14,15,5,6,26,24,2,19,15,25,1,19,10,5,4.62
+5.001-20.000 hab.,5001,20000,25,23,2,20,2,22,22,16,13,5,5,22,21,2,9,9,18,5,10,2,5,4.43
+més de 20.000 hab.,20001,,10,10,0,10,0,10,9,8,5,3,2,10,10,1,2,7,8,2,1,0,2,4.90
