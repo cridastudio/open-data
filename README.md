@@ -15,7 +15,7 @@ Monthly counts of EMA authorisations, FDA approvals and warning letters, industr
 
 ### [Biosimilars authorised by the EMA, by year and molecule](biosimilars-authorised-by-the-ema-by-year-and-molecule/)
 
-crida studio count of the 152 biosimilars for human use authorised in the public EMA file of 3 November 2026. Biosimilars by year of authorisation and by molecule.
+crida studio count of the 153 biosimilars for human use authorised in the public EMA file of 22 November 2026. Biosimilars by year of authorisation and by molecule.
 
 - Web page: https://www.crida.studio/en/insights/guides/ema-approved-biosimilars-2026/
 - Harvard Dataverse: https://doi.org/10.7910/DVN/AV52CG
